@@ -1,0 +1,4 @@
+node_modules/
+prints/
+*.zip
+.DS_Store

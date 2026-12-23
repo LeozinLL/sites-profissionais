@@ -1,0 +1,8 @@
+{
+  "name": "sites-profissionais",
+  "version": "1.0.0",
+  "description": "Cria e revisa sites e landing pages com acabamento profissional, sem cara de feito por IA.",
+  "author": { "name": "LeozinLL" },
+  "license": "MIT",
+  "keywords": ["design", "landing-page", "sites", "frontend", "conversao", "pt-br"]
+}

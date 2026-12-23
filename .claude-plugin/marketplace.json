@@ -1,0 +1,12 @@
+{
+  "name": "leozinll-skills",
+  "description": "Skills para criar sites e landing pages.",
+  "owner": { "name": "LeozinLL" },
+  "plugins": [
+    {
+      "name": "sites-profissionais",
+      "source": "./",
+      "description": "Cria e revisa sites e landing pages com acabamento profissional, sem cara de feito por IA."
+    }
+  ]
+}
