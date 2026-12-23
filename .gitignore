@@ -1,4 +1,5 @@
 node_modules/
 prints/
 *.zip
+!/sites-profissionais.zip
 .DS_Store

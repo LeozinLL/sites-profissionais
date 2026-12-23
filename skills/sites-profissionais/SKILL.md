@@ -44,7 +44,7 @@ Em ajuste pequeno, vá direto ao ponto: leia só a referência do assunto e não
 
 ## Verificador
 
-Exige Node 18+ e Playwright com Chromium.
+Exige Node 18+ e Playwright com Chromium. Se faltar, instale você mesmo no projeto (`npm i -D playwright` e `npx playwright install chromium`) e avise a pessoa em uma linha.
 
 ```bash
 node <pasta-da-skill>/scripts/conferir.mjs http://localhost:3000 --saida ./prints
