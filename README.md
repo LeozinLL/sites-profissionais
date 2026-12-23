@@ -24,9 +24,10 @@ Peça com as suas palavras. A skill entra sozinha quando o assunto é site.
 **Criar do zero**
 
 ```
-Crie uma landing page para uma confeitaria de bolos de casamento.
-Quem visita: noivas de Curitiba. O que quero: pedidos de orçamento.
-As fotos estão na pasta fotos/.
+Crie uma landing page para minha confeitaria de bolos de casamento.
+Quem visita: noivas da minha cidade, quase sempre pelo celular.
+O que quero: que peçam orçamento pelo WhatsApp.
+As fotos estão na pasta fotos/. Se faltar informação, me pergunte.
 ```
 
 **Melhorar o que já existe**
@@ -40,6 +41,8 @@ Esta página está com cara de template. Me mostre 2 caminhos diferentes antes d
 ```
 Confira o site no celular e no computador e corrija o que estiver quebrado.
 ```
+
+Se ela não entrar sozinha, comece com "Use a skill sites-profissionais".
 
 ## Três dicas que mudam o resultado
 
